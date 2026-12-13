@@ -1,0 +1,16 @@
+let prix = "250";
+let quantite = "3";
+const tauxTVA = 0.20;
+console.log(typeof prix);
+console.log(typeof quantite);
+console.log(typeof tauxTVA);
+console.log(prix + quantite);
+console.log(prix * quantite);
+prix = Number(prix);
+quantite = Number(quantite);
+let montantHT = prix * quantite;
+let montantTVA = montantHT * tauxTVA;
+let montantTTC = montantHT + montantTVA;
+console.log("Montant HT :", montantHT);
+console.log("Montant TVA :", montantTVA);
+console.log("Montant TTC :", montantTTC);

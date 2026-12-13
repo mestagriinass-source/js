@@ -1,0 +1,1 @@
+console.log("bojour tous le mode");
